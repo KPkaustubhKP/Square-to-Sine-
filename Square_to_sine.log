@@ -1,0 +1,11 @@
+LTspice 24.0.9 for Windows
+Circuit: * D:\KiCAD\GitHub_KP\Kaustubh-manas-taskphase\Bonus_Task\MANAS_Bonus_Task_KP.asc
+Start Time: Mon Apr 22 17:45:21 2024
+solver = Normal
+Maximum thread count: 8
+tnom = 27
+temp = 27
+method = modified trap
+Direct Newton iteration for .op point succeeded.
+Total elapsed time: 0.306 seconds.
+
