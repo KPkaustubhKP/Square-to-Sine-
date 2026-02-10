@@ -1,4 +1,4 @@
-## Bonus_Task ##
+## Square-to-Sine ##
 * output of 1st, 3rd, 5th and 7th harmonics of sine wave from a 5V 40Hz square wave.
 * A simple adder to sum up the components to get a Fourier series approximation of the wave Input.
 * Used a multiple feedback Band-pass filter to obtain the harmonics.
